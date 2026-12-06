@@ -56,9 +56,10 @@ Outside my day job, I build the whole technology stack behind taxi fleets: solo,
 
 ### 🛠️ Stack
 
-**Code I write:** Swift · TypeScript · Node.js · React · PostgreSQL · Redis<br>
-**Systems I lead:** .NET · iOS & Android · Docker · Cloudflare · Prometheus & Grafana<br>
-**AI:** Claude Code with MCP servers · multi-agent workflows · AI code review
+**I build with:** TypeScript · React · Next.js · Node.js · PostgreSQL · Redis · Swift · Kotlin<br>
+**My teams build with:** .NET · PHP · native iOS & Android · Kotlin Multiplatform · web<br>
+**I run it on:** Docker · Nginx · Cloudflare · Prometheus & Grafana · Sentry · Playwright<br>
+**I work with AI through:** Claude Code with MCP servers · multi-agent workflows · AI code review
 
 ---
 
