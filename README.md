@@ -26,15 +26,15 @@ It's where I keep my hands dirty across the full stack and stress-test new AI wo
 
 ## 📈 Track record
 
-| | Role | Scope |
+| Company | Role | Impact |
 |---|---|---|
-| **Caucasus Auto** | CTO & Board Member | 700+ people · 8 countries |
-| **TBC** (LSE-listed) | Digital Banking Tech Lead | 100+ engineers · grew from payments → retail & business mobile/web → all of Digital Banking |
-| **Tegeta Holding** | CTO / CIO | 130-person tech org · ₾30.3M budget · Georgia's largest automotive group |
-| **Speechify** (remote) | Mobile, QA & Automation Lead | US app with 20M+ users |
-| **SPACE → TBC Uzbekistan** | Founding team (1 of 10) | Launched SPACE, the digital bank in Georgia whose model became TBC Uzbekistan · 4–5 years |
+| 🚗 **Caucasus Auto** | CTO & Board Member | 700+ people · 8 countries |
+| 🏦 **TBC Bank** | Digital Banking Tech Lead | 100+ engineers · payments → all of Digital |
+| 🔧 **Tegeta Holding** | CTO / CIO | 130 people · ₾30M budget |
+| 🎧 **Speechify** | Mobile, QA & Automation Lead | 20M+ users · US, remote |
+| 🚀 **SPACE → TBC Uzbekistan** | Founding team, 1 of 10 | Digital bank built from zero |
 
-Started as an **iOS engineer in 2013**. Swift is still my first love.
+<sub>Started as an iOS engineer in 2013. Swift is still my first love.</sub>
 
 ## 🏆 Recognition
 
